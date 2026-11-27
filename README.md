@@ -16,13 +16,13 @@ I study computer engineering at the Federal University of Paraíba. Most of what
 
 Coursework gave me the fundamentals. Side projects are where I find out whether I actually understood them.
 
-## Tools I reach for
+## Some Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,lua,bash,opencv,tensorflow,git,linux,neovim,docker&perline=12" alt="C++, C, Python, TypeScript, Lua, Bash, OpenCV, TensorFlow, Git, Linux, Neovim, Docker" />
 </p>
 
-## GitHub, in numbers
+## GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jrrlucenafilho&layout=compact&langs_count=8&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="Most used languages" />
