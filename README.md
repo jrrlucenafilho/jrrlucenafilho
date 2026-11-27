@@ -36,7 +36,11 @@ Coursework gave me the fundamentals. Side projects are where I find out whether 
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jrrlucenafilho&theme=github_dark" alt="Contribution activity over the last year" />
 </p>
 
-## Selected projects
+<p align="center">
+  <img width="98%" src="./profile-3d-contrib/profile-night-view.svg" alt="Contribution calendar as a 3D city" />
+</p>
+
+## Some projects
 
 | Project | What it does | Built with |
 |:--|:--|:--|
