@@ -12,11 +12,7 @@
 
 ---
 
-I study computer engineering at the Federal University of Paraíba. Most of what I build sits somewhere between low-level code and images.
-
-I like systems thinking. The part I enjoy most is stepping back, seeing how the pieces fit together, finding what's actually broken, then building a solution instead of patching the symptom.
-
-Coursework gave me the fundamentals. Side projects are where I find out whether I actually understood them.
+I study computer engineering at the Federal University of Paraíba. Most of what I build sits somewhere between low-level code and image processing. I like systems thinking, building and fixing stuff until it works.
 
 ## Some Tools
 
