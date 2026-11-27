@@ -22,6 +22,20 @@ Coursework gave me the fundamentals. Side projects are where I find out whether 
   <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,lua,bash,opencv,tensorflow,git,linux,neovim,docker&perline=12" alt="C++, C, Python, TypeScript, Lua, Bash, OpenCV, TensorFlow, Git, Linux, Neovim, Docker" />
 </p>
 
+## GitHub, in numbers
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jrrlucenafilho&layout=compact&langs_count=8&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img width="98%" src="https://streak-stats.demolab.com/?user=jrrlucenafilho&theme=github-dark-blue&background=0d1117&border=30363d&stroke=30363d" alt="Commit streak" />
+</p>
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jrrlucenafilho&theme=github_dark" alt="Contribution activity over the last year" />
+</p>
+
 ## Selected projects
 
 | Project | What it does | Built with |
