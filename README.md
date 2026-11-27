@@ -23,10 +23,6 @@ I study computer engineering at the Federal University of Paraíba. Most of what
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jrrlucenafilho&layout=compact&langs_count=8&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="Most used languages" />
-</p>
-
-<p align="center">
   <img width="98%" src="https://streak-stats.demolab.com/?user=jrrlucenafilho&theme=github-dark-blue&background=0d1117&border=30363d&stroke=30363d" alt="Commit streak" />
 </p>
 
