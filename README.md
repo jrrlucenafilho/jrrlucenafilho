@@ -1,6 +1,6 @@
 <div align="center">
 
-# José Ricardo Rodrigues
+# José Ricardo
 
 **Computer Engineering @ UFPB** · João Pessoa, Brazil
 
@@ -12,31 +12,14 @@
 
 ---
 
-I study computer engineering at the Federal University of Paraíba. Most of what I build sits somewhere between low-level code and images: an OpenGL viewer for STL and OBJ models, a racing game you steer with your face, a PPM compressor, a memory pager that runs FIFO, LRU and the optimal algorithm side by side.
+I study computer engineering at the Federal University of Paraíba. Most of what I build sits somewhere between low-level code and images.
 
 Coursework gave me the fundamentals. Side projects are where I find out whether I actually understood them.
-
-Lately I've been working on **Forest Fragmentation Finder**, which looks for canopy openings in the Atlantic Forest around João Pessoa and Recife using Sentinel-2 imagery and a one-class detector.
 
 ## Tools I reach for
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,lua,bash,opencv,tensorflow,git,linux,neovim,docker&perline=12" alt="C++, C, Python, TypeScript, Lua, Bash, OpenCV, TensorFlow, Git, Linux, Neovim, Docker" />
-</p>
-
-## GitHub, in numbers
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jrrlucenafilho&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jrrlucenafilho&layout=compact&langs_count=8&theme=github_dark&bg_color=0d1117&border_color=30363d" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://streak-stats.demolab.com/?user=jrrlucenafilho&theme=github-dark-blue&background=0d1117&border=30363d&stroke=30363d" alt="Commit streak" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jrrlucenafilho&theme=github_dark" alt="Contribution activity over the last year" />
 </p>
 
 ## Selected projects
