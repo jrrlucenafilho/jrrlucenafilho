@@ -37,7 +37,7 @@ Coursework gave me the fundamentals. Side projects are where I find out whether 
 </p>
 
 <p align="center">
-  <img width="98%" src="./profile-3d-contrib/profile-night-view.svg" alt="Contribution calendar as a 3D city" />
+  <img width="98%" src="./profile-3d-contrib/profile-night-green.svg" alt="Contribution calendar as a 3D city" />
 </p>
 
 ## Some projects
